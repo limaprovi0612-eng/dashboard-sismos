@@ -6,7 +6,8 @@ Este proyecto transforma el Análisis Exploratorio de Datos (EDA) desarrollado s
 A diferencia de un informe estadístico tradicional, este tablero permite filtrar dinámicamente por tipo de evento, rango de magnitud y régimen de profundidad, integrando visualizaciones claras, validación estadística y recomendaciones prácticas para la gestión del riesgo territorial.
 
 ## 🔗 Enlaces del Proyecto
-* **Dashboard publicado en Streamlit Community Cloud:** https://streamlit.app
+* **Dashboard publicado en Streamlit Community Cloud:** https://limaprovi0612-eng-dashboard-sismos-app-qinz4l.streamlit.app
+
 * **Captura de pantalla:** ![Vista del Dashboard](captura_dashboard.png)
 
 ## 📌 Hallazgos Principales del EDA
@@ -17,7 +18,8 @@ A diferencia de un informe estadístico tradicional, este tablero permite filtra
 
 ## 💻 Instalación y Ejecución Local
 1. Clonar este repositorio:
-   `git clone https://github.com`
+   `git clone https://github.com/limaprovi0612-eng/dashboard-sismos.git`
+
 2. Instalar las dependencias:
    `pip install -r requirements.txt`
 3. Ejecutar la aplicación:
